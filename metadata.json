@@ -1,0 +1,7 @@
+{
+  "name": "Goldstone Psychiatry and Interventions",
+  "description": "The future home of Goldstone Psychiatry and Interventions. Professional mental health services launching soon. Currently under construction.1",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
